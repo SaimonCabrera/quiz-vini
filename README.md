@@ -31,3 +31,22 @@ open http://localhost:8080
 ```
 
 Para parar o servidor: `Ctrl+C` no terminal onde ele está rodando.
+
+## Enviar para o GitHub
+
+1. Crie um repositório vazio em [github.com/new](https://github.com/new) (sem README, sem `.gitignore`).
+2. No terminal, na pasta do projeto:
+
+```bash
+git remote add origin https://github.com/SEU_USUARIO/quiz-vini.git
+git push -u origin main
+```
+
+Substitua `SEU_USUARIO` pelo seu usuário do GitHub.
+
+Se o repositório já existir e der erro de remote, use:
+
+```bash
+git remote set-url origin https://github.com/SEU_USUARIO/quiz-vini.git
+git push -u origin main
+```
