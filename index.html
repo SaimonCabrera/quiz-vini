@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz JNG</title>
+    <!-- abaixo o import da font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container my-5">
+         <div class="d-flex justify-content-center align-items-center mb-4">
+            <img src="imagens/logoJoguei.jpeg" alt="Logo" class="me-3" style="height: 150px;">
+            <h1 class="text-center">
+                Qual Vinícius do Joguei no Grupo combina mais com você?
+            </h1>
+        </div>
+        <h3>Todo mundo merece um Vinícius e, como possuímos muitos, este quiz te ajudará a descobrir o que combina com você!</h3>
+        <br>
+        <div id="quiz">
+            <div class="question-container mb-4">
+                <h2>Onde você encontraria o amor da sua vida?</h2>
+                <div class="row">
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/local/cervejada.jpg" class="card-img-top" alt="Cervejada Universitária">
+                            <div class="card-body text-center">
+                                <p class="card-text">Cervejada Universitária</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/local/anime.jpg" class="card-img-top" alt="Evento de Anime">
+                            <div class="card-body text-center">
+                                <p class="card-text">Evento de Anime</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="drvini">
+                            <img src="imagens/local/kevin.jpg" class="card-img-top" alt="Festa Kevin">
+                            <div class="card-body text-center">
+                                <p class="card-text">Festa Kevin</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/local/igreja.png" class="card-img-top" alt="Igreja">
+                            <div class="card-body text-center">
+                                <p class="card-text">Igreja</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="drvini">
+                            <img src="imagens/local/banheiro.jpg" class="card-img-top" alt="Banheiro da Smartfit">
+                            <div class="card-body text-center">
+                                <p class="card-text">Banheiro da Smartfit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/local/crossfit.jpg" class="card-img-top" alt="Aula experimental de Crossfit">
+                            <div class="card-body text-center">
+                                <p class="card-text">Aula experimental de Crossfit</p>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+            </div>
+            <!-- fim pergunta 1-->
+            <div class="question-container mb-4">
+                <h2>Escolha uma ANA</h2>
+                <div class="row">
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/ana/iniciana.jpg" class="card-img-top" alt="IniciANA">
+                            <div class="card-body text-center">
+                                <p class="card-text">IniciANA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="drvini">
+                            <img src="imagens/ana/jennyana.jpeg" class="card-img-top" alt="JennyANA">
+                            <div class="card-body text-center">
+                                <p class="card-text">JennyANA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/ana/revistana.jpg" class="card-img-top" alt="RevistANA">
+                            <div class="card-body text-center">
+                                <p class="card-text">RevistANA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/ana/bbbANA.jpeg" class="card-img-top" alt="bbbANA">
+                            <div class="card-body text-center">
+                                <p class="card-text">bbbANA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/ana/camisetANA.png" class="card-img-top" alt="CamisetANA">
+                            <div class="card-body text-center">
+                                <p class="card-text">CamisetANA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/ana/fofANA.jpeg" class="card-img-top" alt="fofANA">
+                            <div class="card-body text-center">
+                                <p class="card-text">fofANA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- fim pergunta 2-->
+            <div class="question-container mb-4">
+                <h2>Qual seu homem ideal?</h2>
+                <div class="row">
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="drvini">
+                            <img src="imagens/homem/casado.png" class="card-img-top" alt="casado">
+                            <div class="card-body text-center">
+                                <p class="card-text">Casado</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/homem/furry.jpg" class="card-img-top" alt="furry">
+                            <div class="card-body text-center">
+                                <p class="card-text">Furry</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/homem/pdrao.png" class="card-img-top" alt="padrao">
+                            <div class="card-body text-center">
+                                <p class="card-text">Padrão</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/homem/pentelhuda.jpg" class="card-img-top" alt="pentelhuda">
+                            <div class="card-body text-center">
+                                <p class="card-text">Pentelhudo</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/homem/sigilosa.jpg" class="card-img-top" alt="sigilosa">
+                            <div class="card-body text-center">
+                                <p class="card-text">Sigiloso</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/homem/twink.jpg" class="card-img-top" alt="twink">
+                            <div class="card-body text-center">
+                                <p class="card-text">Twink</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- fim pergunta 3-->
+            <div class="question-container mb-4">
+                <h2>Quem você é do joguei no grupo?</h2>
+                <div class="row">
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="drvini">
+                            <img src="imagens/joguei/jenny.jpg" class="card-img-top" alt="Jenny">
+                            <div class="card-body text-center">
+                                <p class="card-text">Jenny</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/joguei/controley.jpeg" class="card-img-top" alt="Controle Y">
+                            <div class="card-body text-center">
+                                <p class="card-text">Controle Y</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/joguei/fabao.jpg" class="card-img-top" alt="fabao">
+                            <div class="card-body text-center">
+                                <p class="card-text">Fabão </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/joguei/DacotaMonteiro.png" class="card-img-top" alt="dacota">
+                            <div class="card-body text-center">
+                                <p class="card-text">Dacota</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/joguei/ana.jpeg" class="card-img-top" alt="ana">
+                            <div class="card-body text-center">
+                                <p class="card-text">Ana Mary B</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- fim pergunta 4-->
+      <div class="question-container mb-4">
+                <h2>Escolha um não Vini</h2>
+                <div class="row">
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/naovini/baraty.jpeg" class="card-img-top" alt="baraty">
+                            <div class="card-body text-center">
+                                <p class="card-text">Baraty</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="drvini">
+                            <img src="imagens/naovini/dani.jpg" class="card-img-top" alt="Dani Variedades">
+                            <div class="card-body text-center">
+                                <p class="card-text">Dani Variedades</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/naovini/miguelito.jpg" class="card-img-top" alt="Miguelito">
+                            <div class="card-body text-center">
+                                <p class="card-text">Miguelito </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="marcolino">
+                            <img src="imagens/naovini/rod.png" class="card-img-top" alt="Rod">
+                            <div class="card-body text-center">
+                                <p class="card-text">Rod</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="denadai">
+                            <img src="imagens/naovini/suellen.jpeg" class="card-img-top" alt="Suellen">
+                            <div class="card-body text-center">
+                                <p class="card-text">Suellen</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-4 mb-3">
+                        <div class="option card" data-correspondencia="vinip">
+                            <img src="imagens/naovini/wev.jpeg" class="card-img-top" alt="Wev">
+                            <div class="card-body text-center">
+                                <p class="card-text">Wev</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- fim pergunta 5-->
+        </div>
+       <button id="submit" class="btn w-100" style="display: none;">Ver Resultado</button>
+        <div id="result"></div>
+    </div>
+
+    <footer id="footer" class="text-center mt-5 py-3">
+        <p>Este quiz foi criado sem fins lucrativos e ofensivos. Se alguém citado aqui se incomodar, por favor, me avise.</p>
+        <p> Apoiadores JNG todos os direitos reservados - 2026</p>
+    </footer>
+ 
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+    
+</body>
+</html>

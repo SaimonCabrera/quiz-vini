@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Abrir quiz no Chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Iniciar servidor local"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Abrir index.html (arquivo local)",
+            "file": "${workspaceFolder}/index.html"
+        }
+    ]
+}

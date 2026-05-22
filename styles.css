@@ -1,0 +1,142 @@
+.merriweather-regular {
+    font-family: "Merriweather", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-family: "Merriweather", serif;
+    background: linear-gradient(165deg, #4a5fd4 0%, #5e4a9e 55%, #6b4f8f 100%);
+    background-attachment: fixed;
+    color: #2a2a2a;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 5vw;
+    word-wrap: break-word;
+    color: #0a0a0a;
+}
+
+h2 {
+    font-size: 5vw;
+    word-wrap: break-word;
+    color: #151515;
+}
+
+h3 {
+    color: #252525;
+    font-weight: 400;
+}
+
+.question-container {
+    margin-bottom: 20px;
+}
+
+.option {
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+    background-color: rgba(255, 255, 255, 0.92);
+}
+
+.option:hover {
+    transform: scale(1.05);
+}
+
+.option.selected {
+    border: 2px solid #1a1a1a;
+    background-color: #ffffff;
+}
+
+.card-text,
+.option .card-body p {
+    color: #333333;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    color: #1f1f1f;
+}
+
+#result img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+#result a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #141414;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#result a:hover {
+    background-color: #e0e0e0;
+    color: #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+#submit {
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #121212;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#submit:hover {
+    background-color: #d4d4d4;
+    color: #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 6vw;
+    }
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.fixed-size-image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #0f0f0f;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+#footer p {
+    color: #0d0d0d;
+    margin-bottom: 0.5rem;
+}
+
+#footer p:last-child {
+    color: #282828;
+}
